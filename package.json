@@ -1,0 +1,23 @@
+{
+  "name": "playwright-mcp-demo",
+  "version": "1.0.0",
+  "description": "AI-augmented UI test framework using Playwright MCP Server + GitHub Copilot",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "allure generate allure-results --clean && allure open",
+    "mcp:start": "ts-node mcp/mcp-server.ts",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "allure-playwright": "^3.0.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
